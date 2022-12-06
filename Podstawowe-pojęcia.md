@@ -26,10 +26,8 @@ Ze względu na historię Więźni, a konkretniej kluczowy wpływ [Cesarstwa Gran
 
 * Kąt pełny to 100 stopni. No chyba, że w wypadku [współrzędnych geograficznych]. Tam jest problem - O ile długość geograficzna biegnie od 0 do 100 podążając za ruchem słońca i 0 wypada w [Vetu Pori]... To szerokość też się tam zeruje. I osiąga -100 na biegunie północym i 100 na biegunie południowym. Czy to znaczy, że Vetu Pori jest na równiku? [No właśnie nie koniecznie]. 
 
-
-# Kluczowe wydarzenia historyczne
-
-# Ważne koncepty i założenia
+# Timeline
+[Timeline]
 
 # Lista tagów do wyszukiwania
 [Tagi](https://github.com/GrzegorzDomaradzki/Noja/wiki/Tagi) 
