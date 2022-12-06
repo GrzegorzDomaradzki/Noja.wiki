@@ -26,6 +26,8 @@ Ze względu na historię Więźni, a konkretniej kluczowy wpływ [Cesarstwa Gran
 
 * Kąt pełny to 100 stopni. No chyba, że w wypadku [współrzędnych geograficznych]. Tam jest problem - O ile długość geograficzna biegnie od 0 do 100 podążając za ruchem słońca i 0 wypada w [Vetu Pori]... To szerokość też się tam zeruje. I osiąga -100 na biegunie północym i 100 na biegunie południowym. Czy to znaczy, że Vetu Pori jest na równiku? [No właśnie nie koniecznie]. 
 
+* Pomiar czasu odbywa się od roku 0 - Upadku Cesarstwa Granicznego. Tak jest rok 0. Oraz daty pr.u. (przed upadkiem Cesarstwa) i p.u. (po upadku). Po więcej udaj się do [kalendarza]
+
 # Timeline
 [Timeline]
 
