@@ -1,6 +1,6 @@
 # Więżnia
 
-[Więźnia] jest jedynym księżycem [Noji] - gazowego olbrzyma. Obecnie jest to jedyne miejsce we wszechświecie gdzie potwierdzono występowanie życia.
+[Więźnia](https://github.com/GrzegorzDomaradzki/Noja/wiki/Wi%C4%99%C5%BAnia) jest jedynym księżycem [Noji] - gazowego olbrzyma. Obecnie jest to jedyne miejsce we wszechświecie gdzie potwierdzono występowanie życia.
 
 Tak. Jest księżycem co nie pozostaje bez wpływu na [warunki na niej panujące]. O zasady działania tego globu nie pytajcie, gdyż jest to temat [bardzo niewygodny].
 
