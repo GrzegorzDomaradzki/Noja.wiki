@@ -24,6 +24,8 @@ Podczas tworzenia symboli kierowano się kilkoma zasadami.
 4. Minimalizm - Jeżeli coś można zapisać sumą do 3 innych istniejących znaków to nie potrzebuje to znaku.
 5. Użytkowość - Jeżeli znak nie jest wymagany do przekazywania ważnych informacji, to nie zostanie stworzony. Pismo cesarskie nie służy do celów artystycznych.
 
+W zrozumieniu idei i ostatecznego kształtu pisma pomaga też zrozumienie rasizmu i nacjonalizmu. Pismo Cesarskie było tworzone przez Cesarskich do komunikacji z mieszkańcami kontraktowymi. Czyli w oczach części cesarskich - (im dalej w historii tym mocnej) z głupkami, barbażyńcami, prymitywami itd. Było to pismo dla brudasów, co prowadziło do powstania fascynujących związków. Np. przez dobrą setkę lat, cesarscy w geście wyśmiania mentalności ludzi dla których piszą obrazki określili znak przywódcy jako połącznie... Człowiek + duży + penis. Bo wiecie, brudasy ungabunga itd. Zreformowano to człowiek + siła, po incydencie... w którym człowiek + duży + penis pewnego obecującego chcącego podpisać kontrakt plemienia okazała się kobietą, a dyplomata cesarski okazał się człowiek + śmierć + włócznia.
+
 # Formy zaawansowane
 Za [Adriana Szalonego](https://github.com/GrzegorzDomaradzki/Noja/wiki/Adrian-Szalony) stworzone zostały dodatkowe zestawy znaków. Nie każdy przecież musi znać wszystkie słowa. Zaopatrzone odpowiednim indeksem wprowadzone zostały np. zestaw metalurgiczny, górniczy, medyczny, nawigatorski, wojskowy itd. 
 
