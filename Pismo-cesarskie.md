@@ -6,7 +6,7 @@ Prowadziło to do licznych problemów gdy nawet w obrębie jednego łańcucha za
 
 Rozwiązaniem było pismo Cesarskie. Zestaw piktogramów posiadających tylko znaczenie, ale pozbawionych translacji fonetycznej. Tę samą informację mogły przeczytać 2 osoby znające różne języki, a rozmowy bez tłumacza mogły odbywać się przez pisanie do siebie.
 
-Czasami pismo to  stawało się pierwszym sposobem zapisu w historii danej nacji. W innych - nie budziło sprzeciwu jako zapis wyłącznie użytkowy użytkowy.
+Czasami pismo to  stawało się pierwszym sposobem zapisu w historii danej nacji. W innych - nie budziło sprzeciwu jako zapis wyłącznie użytkowy.
 
 # Tworzenie znaków
 
